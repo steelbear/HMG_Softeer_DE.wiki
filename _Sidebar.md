@@ -1,0 +1,29 @@
+<h1>회고</h1>
+<details><summary>Week1 (07/01 ~ 07/05)</summary>
+    <ul>
+        <li>[[W1 - 07/01 (월)|회고0701]]</li>
+        <li>[[W1 - 07/02 (화)|회고0702]]</li>
+        <li>[[W1 - 07/03 (수)|회고0703]]</li>
+        <li>[[W1 - 07/04 (목)|회고0704]]</li>
+        <li>[[W1 - 07/05 (금)|회고0705]]</li>
+    </ul>
+</details>
+<details open><summary>Week2 (07/08 ~ 07/12)</summary>
+    <ul>
+        <li>[[W2 - 07/08 (월)|회고0708]]</li>
+    </ul>
+</details>
+<h1>[[What I Learnt|wil_main]]</h1>
+<details><summary>Week1</summary>
+<ul>
+    <li>[[sqlite3 사용하기|w1_sqlite3]]</li>
+    <li>[[sqlite에서 다른 SQL|w1_sqlite_sql]]</li>
+    <li>[[python에서 Logging하기|w1_logging]]</li>
+    <li>[[sqlite에서 집계함수 정의하기|w1_sqlite_aggregation]]</li>
+    <li>[[BeautifulSoup4로 HTML Parsing|w1_bs4]]</li>
+</ul>
+</details>
+<details open><summary>Week2</summary>
+<ul>
+</ul>
+</details>
