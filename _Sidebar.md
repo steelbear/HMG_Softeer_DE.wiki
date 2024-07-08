@@ -25,5 +25,6 @@
 </details>
 <details open><summary>Week2</summary>
 <ul>
+    <li>[[WordCloud로 word cloud 그리기|w2_wordcloud]]</li>
 </ul>
 </details>
