@@ -1,5 +1,6 @@
 # Word cloud
 ![image](https://github.com/steelbear/HMG_Softeer_DE/assets/12878951/594b84e8-88bc-4422-9cec-e24b419899ea)
+
 Word cloud란 단어들을 구름처럼 군집을 이루듯 배치한 시각 자료를 말한다. 단어의 크기와 색을 통해 각 단어별의 상대적인 크기나 비율을 나타낸다.
 위의 그림은 긍정적/부정적 tweet들을 모으고 단어 빈도를 폰트 크기로 나타낸 Word Cloud다. 이를 통해 각 긍정적 또는 부정적 tweet에서 어떤 단어가 많이 나오는지 한눈에 알 수 있다.
 
