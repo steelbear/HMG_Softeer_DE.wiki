@@ -11,6 +11,7 @@
 <details open><summary>Week2 (07/08 ~ 07/12)</summary>
     <ul>
         <li>[[W2 - 07/08 (월)|회고0708]]</li>
+        <li>[[W2 - 07/09 (화)|화고0709]]</li>
     </ul>
 </details>
 <h1>[[What I Learnt|wil_main]]</h1>
