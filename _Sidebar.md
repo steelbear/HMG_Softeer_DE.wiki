@@ -28,5 +28,6 @@
 <details open><summary>Week2</summary>
 <ul>
     <li>[[WordCloud로 word cloud 그리기|w2_wordcloud]]</li>
+    <li>[[데이터 가공 기술의 발전과 그 위험성|w2_twitter_election_paper]]</li>
 </ul>
 </details>
