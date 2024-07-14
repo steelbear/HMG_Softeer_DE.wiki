@@ -49,7 +49,7 @@
 </ul>
 </details>
 
-<details><summary>Week3</summary>
+<details open><summary>Week3</summary>
 <ul>
 </ul>
 </details>
