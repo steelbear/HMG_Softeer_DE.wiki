@@ -8,6 +8,7 @@
         <li>[[W1 - 07/05 (금)|회고0705]]</li>
     </ul>
 </details>
+
 <details><summary>Week2 (07/08 ~ 07/12)</summary>
     <ul>
         <li>[[W2 - 07/08 (월)|회고0708]]</li>
@@ -17,6 +18,7 @@
         <li>[[W2 - 07/12 (금)|회고0712]]</li>
     </ul>
 </details>
+
 <details open><summary>Week3 (07/15 ~ 07/19)</summary>
     <ul>
         <li>[[W2 - 07/15 (월)|회고0715]]</li>
@@ -26,6 +28,7 @@
         <li>[[W2 - 07/19 (금)|회고0719]]</li>
     </ul>
 </details>
+
 <h1>[[What I Learnt|wil_main]]</h1>
 <details><summary>Week1</summary>
 <ul>
@@ -36,6 +39,7 @@
     <li>[[BeautifulSoup4로 HTML Parsing|w1_bs4]]</li>
 </ul>
 </details>
+
 <details><summary>Week2</summary>
 <ul>
     <li>[[WordCloud로 word cloud 그리기|w2_wordcloud]]</li>
@@ -43,8 +47,9 @@
     <li>[[Alpine OS|w2_alpine_os]]</li>
     <li>[[Sharing Queue in Python|w2_sharing_queue]]</li>
 </ul>
+</details>
+
 <details><summary>Week3</summary>
 <ul>
 </ul>
-</details>
 </details>
