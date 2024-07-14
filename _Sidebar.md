@@ -41,5 +41,6 @@
     <li>[[WordCloud로 word cloud 그리기|w2_wordcloud]]</li>
     <li>[[데이터 가공 기술의 발전과 그 위험성|w2_twitter_election_paper]]</li>
     <li>[[Alpine OS|w2_alpine_os]]</li>
+    <li>[[Sharing Queue in Python|w2_sharing_queue]]</li>
 </ul>
 </details>
