@@ -38,3 +38,6 @@ if __name__ == '__main__':
 ```
 
 다음과 같이 하면 `manager.Queue()`를 통해 공유 메모리 객체를 생성할 수 있다. 다만 직접 `multiprocessing.Queue`를 인스턴스화하는 것과는 달리, 원본 객체에 요청을 넣을 수 있는 프록시(Proxy) 객체가 나오게 된다. 이를 통해 각 자식프로세스는 직접 공유 메모리 객체에 접근하지 않고 공유 데이터를 읽고 쓸 수 있다.
+
+# Reference
+- https://velog.io/@jk01019/multiprocessing-Manager
