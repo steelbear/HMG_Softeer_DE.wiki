@@ -29,6 +29,16 @@
     </ul>
 </details>
 
+<details open><summary>Week4 (07/22 ~ 07/26)</summary>
+    <ul>
+        <li>[[W2 - 07/22 (월)|회고0722]]</li>
+        <li>[[W2 - 07/23 (화)|회고0723]]</li>
+        <li>[[W2 - 07/24 (수)|회고0724]]</li>
+        <li>[[W2 - 07/25 (목)|회고0725]]</li>
+        <li>[[W2 - 07/26 (금)|회고0726]]</li>
+    </ul>
+</details>
+
 <h1>[[What I Learnt|wil_main]]</h1>
 <details><summary>Week1</summary>
 <ul>
@@ -53,6 +63,6 @@
 <ul>
     <li>[[왜 Pool은 Queue를 전달할 수 없을까?|w3_pool_queue]]</li>
     <li>[[sed 간단 복습|w3_sed]]</li>
-    <li>[[Hadoop 공식 문서|w3_hadoop_documentation]]
+    <li>[[Hadoop 공식 문서|w3_hadoop_documentation]]</li>
 </ul>
 </details>
