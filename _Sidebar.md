@@ -19,7 +19,7 @@
     </ul>
 </details>
 
-<details open><summary>Week3 (07/15 ~ 07/19)</summary>
+<details><summary>Week3 (07/15 ~ 07/19)</summary>
     <ul>
         <li>[[W2 - 07/15 (월)|회고0715]]</li>
         <li>[[W2 - 07/16 (화)|회고0716]]</li>
