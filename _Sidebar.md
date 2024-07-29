@@ -29,13 +29,23 @@
     </ul>
 </details>
 
-<details open><summary>Week4 (07/22 ~ 07/26)</summary>
+<details><summary>Week4 (07/22 ~ 07/26)</summary>
     <ul>
         <li>[[W2 - 07/22 (월)|회고0722]]</li>
         <li>[[W2 - 07/23 (화)|회고0723]]</li>
         <li>[[W2 - 07/24 (수)|회고0724]]</li>
         <li>[[W2 - 07/25 (목)|회고0725]]</li>
         <li>[[W2 - 07/26 (금)|회고0726]]</li>
+    </ul>
+</details>
+
+<details open><summary>Week5 (07/29 ~ 08/02)</summary>
+    <ul>
+        <li>[[W2 - 07/29 (월)|회고0729]]</li>
+        <li>[[W2 - 07/30 (화)|회고0730]]</li>
+        <li>[[W2 - 07/31 (수)|회고0731]]</li>
+        <li>[[W2 - 08/01 (목)|회고0801]]</li>
+        <li>[[W2 - 08/02 (금)|회고0802]]</li>
     </ul>
 </details>
 
