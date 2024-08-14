@@ -49,13 +49,23 @@
     </ul>
 </details>
 
-<details open><summary>Week6 (08/05 ~ 08/09)</summary>
+<details><summary>Week6 (08/05 ~ 08/09)</summary>
     <ul>
         <li>[[W6 - 08/05 (월)|회고0805]]</li>
         <li>[[W6 - 08/06 (화)|회고0806]]</li>
         <li>[[W6 - 08/07 (수)|회고0807]]</li>
         <li>[[W6 - 08/08 (목)|회고0808]]</li>
         <li>[[W6 - 08/09 (금)|회고0809]]</li>
+    </ul>
+</details>
+
+<details open><summary>Week7 (08/12 ~ 08/16)</summary>
+    <ul>
+        <li>[[W7 - 08/12 (월)|회고0812]]</li>
+        <li>[[W7 - 08/13 (화)|회고0813]]</li>
+        <li>[[W7 - 08/14 (수)|회고0814]]</li>
+        <li>[[W7 - 08/15 (목)|회고0815]]</li>
+        <li>[[W7 - 08/16 (금)|회고0816]]</li>
     </ul>
 </details>
 
