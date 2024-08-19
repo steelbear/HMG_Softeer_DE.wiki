@@ -59,13 +59,23 @@
     </ul>
 </details>
 
-<details open><summary>Week7 (08/12 ~ 08/16)</summary>
+<details><summary>Week7 (08/12 ~ 08/16)</summary>
     <ul>
         <li>[[W7 - 08/12 (월)|회고0812]]</li>
         <li>[[W7 - 08/13 (화)|회고0813]]</li>
         <li>[[W7 - 08/14 (수)|회고0814]]</li>
         <li>[[W7 - 08/15 (목)|회고0815]]</li>
         <li>[[W7 - 08/16 (금)|회고0816]]</li>
+    </ul>
+</details>
+
+<details open><summary>Week8 (08/19 ~ 08/23)</summary>
+    <ul>
+        <li>[[W7 - 08/19 (월)|회고0819]]</li>
+        <li>[[W7 - 08/20 (화)|회고0820]]</li>
+        <li>[[W7 - 08/21 (수)|회고0821]]</li>
+        <li>[[W7 - 08/22 (목)|회고0822]]</li>
+        <li>[[W7 - 08/23 (금)|회고0823]]</li>
     </ul>
 </details>
 
