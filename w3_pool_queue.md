@@ -33,7 +33,7 @@ if __name__ == '__main__':
 RuntimeError: Queue objects should only be shared between processes through inheritance
 ```
 
-그렇다면 Process은 잘 받았던 Queue는 Pool은 왜 받을 수 없을까요?
+그렇다면 Process은 잘 받았던 Queue를 Pool은 왜 받을 수 없을까요?
 
 # Pool은 인자를 pickling 한다
 ```python
